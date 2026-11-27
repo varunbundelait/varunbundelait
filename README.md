@@ -145,6 +145,13 @@ LMS-style platform with courses, labs & assessments
   <br/><br/>
   <a href="https://hackerblog-kappa.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+  <td width="33%" valign="top" align="center">
+**🛒 Hackerblog E-Commerce**
+<br/>
+LMS-style platform with courses, labs & assessments
+<br/><br/>
+<a href="https://lms.hackerblog.co.in/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  </td>
 </tr>
 </table>
 </div>
