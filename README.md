@@ -182,8 +182,9 @@ professional profile, and experience in building responsive web applications and
 <br/><br/>
 <a href="https://varunbundela.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   </td>
-  
-   <td width="33%" valign="top" align="center">
+</tr>
+<tr>
+  <td width="33%" valign="top" align="center">
 **🛒 Portfolio**
 <br/>
 Developed a professional portfolio showcasing my skills in Backend Development, MERN
