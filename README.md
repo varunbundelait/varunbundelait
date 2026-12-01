@@ -56,7 +56,10 @@ fun_fact: I love exploring cybersecurity and building things that make life easi
 <td width="33%" valign="top" align="center">
 **🩸 Hackerblog**
 <br/>
-Blog platform for cybersecurity enthusiasts & ethical hackers
+Developed and maintained Hackerblog, a cybersecurity-focused platform providing tutorials,
+practical labs, technical blogs, and learning resources covering Ethical Hacking, Web Security,
+Networking, Linux, and Digital Forensics. Focused on responsive UI, SEO/AEO optimization,
+and accessible technical content.
 <br/><br/>
 <a href="https://hackerblog.co.in"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
@@ -64,15 +67,21 @@ Blog platform for cybersecurity enthusiasts & ethical hackers
 <td width="33%" valign="top" align="center">
 **📱 Hackerblog Android App**
 <br/>
-Native Android companion app with real-time updates
+Developed a cybersecurity learning Android application using Java and Android Studio,
+providing tutorials, articles, and educational resources on Ethical Hacking, Web Security,
+Android Security, Linux, Networking, Digital Forensics, OWASP, and Malware Analysis through
+a user-friendly mobile interface.
 <br/><br/>
 <a href="https://play.google.com/store/apps/details?id=xyz.hackerblog"><img src="https://img.shields.io/badge/Play%20Store-00c6ff?style=for-the-badge&logo=googleplay&logoColor=white"/></a>
  
 </td>
 <td width="33%" valign="top" align="center">
-**🤖 Hackerblog AI Assistant**
+**🤖 Hackerblog AI Assistant Chatbot**
 <br/>
-Conversational AI agent for the Hackerblog platform
+Designed and implemented a Hackerblog AI Assistant capable of summarizing blog posts,
+answering technical questions, and generating concise insights from articles. Integrated LLM
+APIs, prompt engineering, and modern web technologies to deliver an interactive and userfriendly experience.
+
 <br/><br/>
 <a href="https://chat.hackerblog.co.in/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
@@ -82,7 +91,10 @@ Conversational AI agent for the Hackerblog platform
 <td width="33%" valign="top" align="center">
 **🎓 Whitedavid23**
 <br/>
-Institute portal with course management & admin dashboard
+WhiteDavid23 is an online education and course management platform designed to provide
+professional cybersecurity, ethical hacking, and software development training. The platform
+enables students to explore courses, register accounts, enroll in programs, make online
+payments, and access career-oriented learning opportunities.
 <br/><br/>
 <a href="https://whitedavid23.org"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
@@ -90,17 +102,11 @@ Institute portal with course management & admin dashboard
 <td width="33%" valign="top" align="center">
 **🎉 EraServices**
 <br/>
-Event management platform with listings & registration
+EraServices is a multi-service platform designed to connect customers with reliable professional
+services across different categories, including event management, home improvement,
+technical support, and repair services. It provides convenient service discovery and customerfocused solutions.
 <br/><br/>
 <a href="https://eraservices.in"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
- 
-</td>
-<td width="33%" valign="top" align="center">
-**🏢 Consult Hagnos**
-<br/>
-Corporate site for a consulting firm
-<br/><br/>
-<a href="https://consulthagnos.com/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
 </td>
 </tr>
