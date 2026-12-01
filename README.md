@@ -54,7 +54,7 @@ fun_fact: I love exploring cybersecurity and building things that make life easi
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-**🩸 Hackerblog**
+**🎓 Hackerblog**
 <br/>
 Developed and maintained Hackerblog, a cybersecurity-focused platform providing tutorials,
 practical labs, technical blogs, and learning resources covering Ethical Hacking, Web Security,
@@ -110,7 +110,7 @@ technical support, and repair services. It provides convenient service discovery
  
 </td>
 <td>
-  **🎉 Helping Hands (NGO)**
+  **🤝 Helping Hands (NGO)**
 <br/>
 Helping Hands is a web-based application developed using PHP and MySQL to support the
 activities of the Helping Hands NGO. It provides a user-friendly platform for donors,
@@ -174,7 +174,7 @@ technical content on Hackerblog.
   <a href="https://hackerblog-kappa.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
   <td width="33%" valign="top" align="center">
-**🛒 Portfolio**
+**💼 Portfolio**
 <br/>
 Developed a professional portfolio showcasing my skills in Backend Development, MERN
 Stack, AI Engineering, and Ethical Hacking. Features project highlights, technical expertise,
@@ -185,13 +185,15 @@ professional profile, and experience in building responsive web applications and
 </tr>
 <tr>
   <td width="33%" valign="top" align="center">
-**🛒 Portfolio**
+**🚌 UPSRTC**
 <br/>
-Developed a professional portfolio showcasing my skills in Backend Development, MERN
-Stack, AI Engineering, and Ethical Hacking. Features project highlights, technical expertise,
-professional profile, and experience in building responsive web applications and secure, AIpowered solutions.
+This project is a web-based Bus Reservation System designed to streamline the process of
+booking and managing bus tickets for users, while providing robust administrative tools for
+efficient operation management. Built using Java technologies (JSP, Servlets) and a MySQL
+database, it aims to provide a user-friendly interface for travellers and a powerful backend for
+administrators.
 <br/><br/>
-<a href="https://varunbundela.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://mega.nz/folder/vIM2nIpb%23VuqMER5s4T69hRwJZD0bYA"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   </td>
 </tr>
 </table>
