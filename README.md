@@ -130,7 +130,12 @@ Tech learning platform — programming, security, AWS, DevOps, AI
 <td width="33%" valign="top" align="center">
 **🛒 Hackerblog E-Commerce**
 <br/>
-LMS-style platform with courses, labs & assessments
+Designed, developed, and maintained a WordPress-based e-commerce portal for online
+course sales using PHP and MySQL. Customized themes and plugins, managed the MySQL
+database, and implemented user registration, secure authentication, course enrollment,
+checkout, and payment integration. Optimized website performance, ensured responsive
+design, and provided ongoing maintenance, updates, and troubleshooting to deliver a reliable
+and user-friendly learning platform.
 <br/><br/>
 <a href="https://lms.hackerblog.co.in/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
@@ -140,23 +145,31 @@ LMS-style platform with courses, labs & assessments
   <td width="33%" valign="top" align="center">
     **🤖 AI Portfolio Chatbot
     <br/>
-    AI-powered portfolio with an interactive virtual assistant, showcasing skills, projects, and professional identity
+   AI Portfolio Chatbot is an AI-powered personal portfolio assistant that allows visitors to
+interact with an intelligent chatbot to learn about my professional background, technical skills,
+projects, experience, and achievements. It provides instant, conversational responses and
+makes portfolio exploration more interactive. 
     <br/><br/>
     <a href="https://portfolio-ai-beige-delta.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 <td width="33%" valign="top" align="center">
   ** 📄 Quick Read AI Summary
   <br/>
-  Instantly generates concise, AI-powered summaries of lengthy articles and blog posts.
+  Quick Read AI Summary is an AI-powered content summarization tool designed to generate
+concise, easy-to-understand summaries of lengthy articles and blog posts. It helps readers
+quickly understand key points, extract important information, and save time while exploring
+technical content on Hackerblog.
   <br/><br/>
   <a href="https://hackerblog-kappa.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
   <td width="33%" valign="top" align="center">
-**🛒 Hackerblog E-Commerce**
+**🛒 Portfolio**
 <br/>
-LMS-style platform with courses, labs & assessments
+Developed a professional portfolio showcasing my skills in Backend Development, MERN
+Stack, AI Engineering, and Ethical Hacking. Features project highlights, technical expertise,
+professional profile, and experience in building responsive web applications and secure, AIpowered solutions.
 <br/><br/>
-<a href="https://lms.hackerblog.co.in/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://varunbundela.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   </td>
 </tr>
 </table>
