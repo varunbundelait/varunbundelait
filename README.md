@@ -112,17 +112,17 @@ technical support, and repair services. It provides convenient service discovery
 </tr>
 <tr>
 <td width="33%" valign="top" align="center">
-**💬 Hackerblog Chatbot**
+**💬 Hackerblog SaaS-based AI Chatbot**
 <br/>
-SaaS AI chatbot powered by Google's Gemini API
+Hackerblog Chatbot is a SaaS-based AI chatbot powered by Google's Gemini API, designed to deliver intelligent, real-time conversations and automated responses. It provides users with an interactive AI assistant for answering questions, generating content, and improving customer support through a fast, scalable, and user-friendly platform.
 <br/><br/>
 <a href="https://hackerblog-chatbot.vercel.app/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
 </td>
 <td width="33%" valign="top" align="center">
-**📚 Hackerblog Tutorials**
+**📚 Hackerblog Tutorials Portal**
 <br/>
-Tech learning platform — programming, security, AWS, DevOps, AI
+Hackerblog Tutorials Portal is a comprehensive tech learning platform offering practical tutorials and resources on programming, cybersecurity, AWS, DevOps, and Artificial Intelligence. It helps developers, students, and tech enthusiasts build skills, explore emerging technologies, and stay updated with the latest industry trends.
 <br/><br/>
 <a href="https://tutorials.hackerblog.co.in/"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
