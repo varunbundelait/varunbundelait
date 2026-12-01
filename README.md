@@ -109,6 +109,17 @@ technical support, and repair services. It provides convenient service discovery
 <a href="https://eraservices.in"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
 </td>
+<td>
+  **🎉 Helping Hands (NGO)**
+<br/>
+Helping Hands is a web-based application developed using PHP and MySQL to support the
+activities of the Helping Hands NGO. It provides a user-friendly platform for donors,
+volunteers, and administrators to manage donations, volunteer registration, and awareness
+events. The system ensures transparency in donation tracking and simplifies the coordination
+of NGO activities, promoting efficient community support and outreach.
+<br/><br/>
+<a href="https://mega.nz/folder/yYUnmByY%238yYDMwsjbxGrMyOWT-k-XA"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top" align="center">
