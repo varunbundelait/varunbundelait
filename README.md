@@ -102,9 +102,7 @@ payments, and access career-oriented learning opportunities.
 <td width="33%" valign="top" align="center">
 **🎉 EraServices**
 <br/>
-EraServices is a multi-service platform designed to connect customers with reliable professional
-services across different categories, including event management, home improvement,
-technical support, and repair services. It provides convenient service discovery and customerfocused solutions.
+Designed and developed EraServices, a WordPress-based multi-service platform built with PHP and MySQL to connect customers with reliable professional services across categories including event management, home improvement, technical support, and repair services. Customized themes and plugins, managed the MySQL database, and ensured responsive, customer-focused service discovery.
 <br/><br/>
 <a href="https://eraservices.in"><img src="https://img.shields.io/badge/View%20Project-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
  
